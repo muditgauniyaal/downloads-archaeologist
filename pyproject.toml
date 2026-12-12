@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "downloads-archaeologist"
+version = "0.1.0"
+description = "Dig up your Downloads folder: oldest files, duplicates, installers, final_v2_REAL.pdf. Local report, deletes nothing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mudit Gauniyal" }]
+keywords = ["downloads", "cleanup", "duplicates", "disk", "cli", "local-first"]
+
+[project.scripts]
+downloads-archaeologist = "downloads_archaeologist:main"
+
+[project.urls]
+Homepage = "https://github.com/muditgauniyaal/downloads-archaeologist"
+
+[tool.setuptools]
+py-modules = ["downloads_archaeologist"]
